@@ -1,0 +1,282 @@
+# F1 Strategy Optimizer - Complete Requirements with GPU Acceleration
+# Python 3.8+ required
+#
+# =====================================================================
+# INSTALLATION INSTRUCTIONS
+# =====================================================================
+#
+# 1. Create and activate a virtual environment:
+#    python -m venv venv
+#    source venv/bin/activate  # On Windows: venv\Scripts\activate
+#
+# 2. Install PyTorch with GPU support (choose one):
+#    For CUDA 11.8 (Recommended for stability):
+#      pip install torch==2.1.0+cu118 torchvision==0.16.0+cu118 torchaudio==2.1.0+cu118 --index-url https://download.pytorch.org/whl/cu118
+#    For CUDA 12.1 (Latest features):
+#      pip install torch==2.1.0+cu121 torchvision==0.16.0+cu121 torchaudio==2.1.0+cu121 --index-url https://download.pytorch.org/whl/cu121
+#    For CPU-only:
+#      pip install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0
+#
+# 3. Install PyTorch Geometric dependencies (if using GNNs):
+#    pip install torch-scatter torch-sparse torch-cluster torch-spline-conv -f https://data.pyg.org/whl/torch-2.1.0+cu121.html
+#
+# 4. Install the remaining requirements:
+#    pip install -r requirements.txt
+#
+# 5. For Windows users, if you encounter terminal issues, uncomment the windows-curses line:
+#    pip install windows-curses
+#
+# =====================================================================
+# Production Requirements with GPU Support
+# Python 3.8+ required
+
+# =====================================================================
+# CORE DEEP LEARNING FRAMEWORKS (GPU SUPPORT)
+# =====================================================================
+# PyTorch with CUDA support (install separately with appropriate CUDA version)
+# For CUDA 11.8: pip install torch==2.1.0+cu118 torchvision==0.16.0+cu118 torchaudio==2.1.0+cu118 --index-url https://download.pytorch.org/whl/cu118
+# For CUDA 12.1: pip install torch==2.1.0+cu121 torchvision==0.16.0+cu121 torchaudio==2.1.0+cu121 --index-url https://download.pytorch.org/whl/cu121
+torch==2.1.0+cu121
+torchvision==0.16.0+cu121
+torchaudio==2.1.0+cu121
+tensorflow==2.14.0
+jax[cuda11_cudnn86]==0.4.20
+
+# =====================================================================
+# REINFORCEMENT LEARNING
+# =====================================================================
+stable-baselines3==2.1.0
+gymnasium==0.29.1
+gym==0.26.2
+sb3-contrib==2.1.0
+
+# =====================================================================
+# ADVANCED ML LIBRARIES
+# =====================================================================
+ray[rllib]==2.7.1
+tianshou==0.5.1
+d3rlpy==2.3.0
+sample-factory==2.1.1
+transformers==4.35.2
+einops==0.7.0
+xformers==0.0.22.post7
+
+# =====================================================================
+# GRAPH NEURAL NETWORKS
+# =====================================================================
+torch-geometric==2.6.1
+dgl==1.1.2
+# Install PyTorch Geometric dependencies with:
+# pip install torch-scatter torch-sparse torch-cluster torch-spline-conv -f https://data.pyg.org/whl/torch-2.1.0+cu121.html
+torch-scatter==2.1.2+pt21cu121
+torch-sparse==0.6.18+pt21cu121
+torch-cluster==1.6.3+pt21cu121
+torch-spline-conv==1.2.2+pt21cu121
+
+# =====================================================================
+# EXPLAINABLE AI
+# =====================================================================
+shap==0.43.0
+lime==0.2.0.1
+captum==0.6.0
+interpret==0.4.4
+
+# =====================================================================
+# OPTIMIZATION & AUTOML
+# =====================================================================
+optuna==3.2.0
+hyperopt==0.2.7
+scikit-optimize==0.9.0
+nevergrad==1.0.1
+
+# =====================================================================
+# F1 DATA + PROCESSING
+# =====================================================================
+fastf1==3.6.1
+pandas==2.3.2
+numpy==1.26.4
+scipy==1.16.1
+scikit-learn>=1.3.0
+
+# =====================================================================
+# VISUALIZATION
+# =====================================================================
+matplotlib==3.10.6
+seaborn>=0.12.0
+plotly==6.3.0
+bokeh==3.3.0
+altair==5.5.0
+
+# =====================================================================
+# API & WEB FRAMEWORK
+# =====================================================================
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+pydantic==2.11.7
+pydantic-settings==2.0.3
+python-multipart==0.0.20
+httpx>=0.25.0
+websockets==13.1
+aiofiles>=23.2.0
+streamlit==1.49.1
+streamlit-aggrid==0.3.4.post3
+streamlit-option-menu==0.3.6
+
+# =====================================================================
+# MONITORING & LOGGING
+# =====================================================================
+tensorboard==2.20.0
+tensorboardX==2.6.2.2
+wandb==0.15.12
+mlflow>=2.8.0
+prometheus-client>=0.18.0
+structlog==23.2.0
+
+# =====================================================================
+# DATA STORAGE
+# =====================================================================
+redis==6.4.0
+pymongo==4.5.0
+sqlalchemy>=2.0.0
+alembic>=1.12.0
+asyncpg==0.29.0
+psycopg2-binary>=2.9.0
+
+# =====================================================================
+# GPU ACCELERATION & OPTIMIZATION
+# =====================================================================
+pytorch-lightning==2.1.2
+accelerate==0.24.1
+numba==0.58.1
+cupy-cuda11x==12.2.0
+onnx==1.15.0
+onnxruntime-gpu==1.16.3
+
+# =====================================================================
+# UTILITIES
+# =====================================================================
+tqdm==4.67.1
+pyyaml==6.0.2
+joblib>=1.3.0
+rich==13.6.0
+python-dotenv==1.0.0
+click==8.2.1
+dill==0.3.7
+cloudpickle==3.1.1
+cachetools==6.2.0
+cattrs==25.2.0
+packaging==25.0
+platformdirs==4.4.0
+toml==0.10.2
+tenacity==9.1.2
+GitPython==3.1.45
+psutil==7.0.0
+pyarrow==14.0.2
+fsspec==2024.6.1
+requests==2.28.1
+requests-cache==1.2.1
+url-normalize==2.2.1
+
+# =====================================================================
+# SECURITY
+# =====================================================================
+python-jose[cryptography]==3.5.0
+passlib[bcrypt]==1.7.4
+email-validator==2.1.0.post1
+cryptography==45.0.7
+bcrypt==4.3.0
+ecdsa==0.19.1
+
+# =====================================================================
+# DEPLOYMENT
+# =====================================================================
+gunicorn>=21.0.0
+celery>=5.3.0
+flower==2.0.1
+sentry-sdk>=1.38.0
+newrelic==9.3.0
+
+# =====================================================================
+# VERSION MANAGEMENT
+# =====================================================================
+setuptools==65.5.0
+wheel==0.41.3
+pip==25.2
+
+# =====================================================================
+# WEB & NETWORKING
+# =====================================================================
+aiohttp==3.12.15
+aiosignal==1.4.0
+yarl==1.20.1
+multidict==6.6.4
+frozenlist==1.7.0
+propcache==0.3.2
+h11==0.16.0
+sniffio==1.3.1
+anyio==4.10.0
+idna==3.4
+certifi==2022.12.7
+urllib3==1.26.13
+charset-normalizer==2.1.1
+blinker==1.9.0
+Werkzeug==3.1.3
+
+# =====================================================================
+# DATA FORMATS & PARSING
+# =====================================================================
+pydantic_core==2.33.2
+jsonschema==4.25.1
+jsonschema-specifications==2025.4.1
+referencing==0.36.2
+rpds-py==0.27.1
+pytz==2025.2
+python-dateutil==2.9.0.post0
+pyparsing==3.2.3
+six==1.17.0
+mpmath==1.3.0
+sympy==1.13.3
+
+# =====================================================================
+# UI & FRONTEND
+# =====================================================================
+pydeck==0.9.1
+tornado==6.5.2
+watchdog==6.0.0
+Jinja2==3.1.4
+MarkupSafe==3.0.2
+narwhals==2.3.0
+
+# =====================================================================
+# WINDOWS-SPECIFIC DEPENDENCIES
+# =====================================================================
+# Uncomment the following line if you encounter issues with curses on Windows:
+# windows-curses==2.3.2
+pywin32==306
+
+# =====================================================================
+# MISCELLANEOUS
+# =====================================================================
+absl-py==2.3.1
+aiohappyeyeballs==2.6.1
+annotated-types==0.7.0
+attrs==25.3.0
+colorama==0.4.6
+contourpy==1.3.3
+cycler==0.12.1
+filelock==3.13.1
+fonttools==4.59.2
+gitdb==4.0.12
+grpcio==1.74.0
+gym-notices==0.1.0
+Markdown==3.9
+networkx==3.3
+pillow==11.0.0
+RapidFuzz==3.14.0
+smmap==5.0.2
+starlette==0.47.3
+timple==0.1.8
+typing_extensions==4.12.2
+typing-inspection==0.4.1
+tzdata==2025.2
+Farama-Notifications==0.0.4

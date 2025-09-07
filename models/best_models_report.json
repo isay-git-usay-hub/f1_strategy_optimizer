@@ -1,0 +1,18 @@
+{
+  "monaco": {
+    "filename": "model_monaco_acc_10.30_f1_0.00_20250907_160614.zip",
+    "path": "C:\\Users\\srdee\\Documents\\Projects\\f1-strategy-optimizer\\models\\monaco\\model_monaco_acc_10.30_f1_0.00_20250907_160614.zip",
+    "metrics": {
+      "accuracy": 10.3,
+      "f1_score": 0.0
+    }
+  },
+  "silverstone": {
+    "filename": "model_silverstone_acc_1.46_f1_0.00_20250907_160731.zip",
+    "path": "C:\\Users\\srdee\\Documents\\Projects\\f1-strategy-optimizer\\models\\silverstone\\model_silverstone_acc_1.46_f1_0.00_20250907_160731.zip",
+    "metrics": {
+      "accuracy": 1.46,
+      "f1_score": 0.0
+    }
+  }
+}
